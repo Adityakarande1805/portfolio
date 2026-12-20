@@ -1,468 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aditya Karande | Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-</head>
-
-<body>
-
-<!-- ================= NAVBAR ================= -->
-
-<header>
-
-    <div class="logo">
-        Aditya<span>.</span>
-    </div>
-
-    <nav>
-
-        <a href="#home">Home</a>
-
-        <a href="#about">About</a>
-
-        <a href="#skills">Skills</a>
-
-        <a href="#projects">Projects</a>
-
-        <a href="#certificates">Certificates</a>
-
-        <a href="#contact">Contact</a>
-
-    </nav>
-
-</header>
-
-<!-- ================= HOME ================= -->
-
-<section id="home" class="home">
-
-    <div class="home-content">
-
-        <h3>Hello, I'm</h3>
-
-        <h1>Aditya Karande</h1>
-
-        <h2>
-            <span id="typing"></span>
-        </h2>
-
-        <p>
-
-            MCA (Data Science) Student passionate about
-            Software Development,
-            Data Analytics,
-            Machine Learning,
-            Data Science,
-            and Data Engineer.
-
-        </p>
-        <h3>Download Resume:</h3>
-
-        <div class="buttons">
-
-            <a href="assets\Aditya%20Karande%20resume.pdf" class="btn" download>
-                Data Science
-            </a>    
-            <a href="assets/Aditya%20Karande%20SE%20resume.pdf" class="btn" download>
-
-                Software Engineer
-
-            </a>
-
-            <a href="#projects" class="btn2">
-
-                View Projects
-
-            </a>
-
-        </div>
-
-    </div>
-
-    <div class="home-image">
-
-        <img src="images\Aditya__image.jpeg" alt="Profile">
-
-    </div>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aditya Karande — Data Science & Machine Learning</title>
+<meta name="description" content="Aditya Karande’s data science portfolio. Explore published healthcare model selection research, customer segmentation and vehicle price prediction.">
+<link rel="stylesheet" href="style.css">
+<body><header><a class="brand" href="#home">AK<span>.</span></a><nav><a href="#work">Projects</a><a href="#research">Publication</a><a href="#about">About</a></nav><a class="contact" href="#contact">Contact ↗</a></header>
+<main id="home">
+<section class="hero">
+<div><small>Pune, India &nbsp; / &nbsp; MCA · Data Science</small>
+<h1>Aditya <em>Karande</em></h1>
+<h2>Data Science &amp; Machine Learning</h2>
+<p>I build tools that help people choose machine learning models and understand their data. My published research explores how to shortlist classifiers for a new healthcare dataset.</p>
+<div class="links"><a class="btn" href="#work">Explore projects ↓</a><a href="assets/Aditya-Karande-CV.pdf" download>Download CV ↓</a></div></div>
+<div class="art"><div class="portrait"><img src="images/Aditya__image.jpeg" alt="Aditya Karande"></div></div>
 </section>
-
-<!-- ================= ABOUT ================= -->
-
-<section id="about">
-
-    <h2 class="heading">About Me</h2>
-
-    <div class="about-container">
-
-        <div class="about-image">
-
-            <img src="images\The_Ultimate_Job_Ready_Data_Science_Course_Certificate_page-0001.jpg">
-
-        </div>
-
-        <div class="about-content">
-
-            <h3>Software Engineer & Data Science Student</h3>
-
-            <p>
-
-                I am pursuing MCA in Data Science and have a strong interest
-                in Software Development, Data Analytics, Machine Learning,
-                and Artificial Intelligence.
-
-                I enjoy building real-world projects using Python,
-                SQL, Java, Power BI, and modern web technologies.
-
-                My goal is to contribute to innovative software solutions
-                while continuously improving my technical skills.
-
-            </p>
-
-        </div>
-
-    </div>
-
+<section id="work"><small>01 &nbsp; / &nbsp; Selected projects</small>
+<article class="feature">
+<div><small>Healthcare · Completed research</small>
+<h2>Which classifiers should you try first?</h2>
+<p>I built a Streamlit dashboard that recommends three classifiers for a new healthcare dataset. I extracted 17 dataset characteristics and compared seven algorithms using weighted F1 scores.</p>
+<p>A Random Forest learned to make recommendations from those comparisons. I tested it by holding out one dataset at a time.</p>
+<div class="links"><a href="https://github.com/Adityakarande1805/healthcare-meta-learning-framework">View GitHub project ↗</a><a href="#research">Publication ↓</a></div></div>
+<aside><small>Top-three recommendation accuracy</small><strong>83.33%</strong>
+<div class="score" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<p>On <b>5 of 6</b> held-out datasets, the shortlist included the classifier with the highest weighted F1 score.</p>
+<div class="note">This measures model selection, not patient-level prediction accuracy.</div></aside>
+</article>
+<div class="grid">
+<article><small>Clustering / Streamlit</small><h3>Customer segmentation</h3><p>I grouped customers by age, income and spending score with K-Means. I used PCA to visualize the groups and built an interactive dashboard to compare customer profiles.</p><a href="https://github.com/Adityakarande1805/Machine-Learning-Based-Customer-Profiling-and-Market-Segmentation-System">View code ↗</a></article>
+<article><small>Regression / Python</small><h3>Ford car price prediction</h3><p>I built regression models to estimate vehicle prices. I engineered features from vehicle attributes, encoded categorical variables and compared models using MAE, RMSE and R².</p><details><summary>How I evaluated the models</summary><p>MAE measures the average size of a pricing error. RMSE gives larger errors more weight. R² compares the model with a baseline that predicts the mean price.</p></details></article>
+</div>
 </section>
-
-<!-- ================= EDUCATION ================= -->
-
-<section id="education">
-
-    <h2 class="heading">
-
-        Education
-
-    </h2>
-
-    <div class="education-box">
-
-        <div class="edu-card">
-
-            <h3>MCA (Data Science)</h3>
-
-            <p>Sinhgad Institute of Management and Computer Application</p>
-
-            <span>2025 - 2027</span>
-
-        </div>
-
-        <div class="edu-card">
-
-            <h3>Bachelor of Computer Applications</h3>
-
-            <p>Ganpatrao Arawade Commerce College</p>
-
-            <span>Completed</span>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= SKILLS ================= -->
-
-<section id="skills">
-
-    <h2 class="heading">
-
-        Technical Skills
-
-    </h2>
-
-    <div class="skills-container">
-
-        <div class="skill-box">
-
-            <h3>Programming</h3>
-
-            <ul>
-
-                <li>Python</li>
-
-                <li>Java</li>
-
-                <li>C#</li>
-
-                <li>SQL</li>
-
-                <li>HTML</li>
-
-                <li>CSS</li>
-
-                <li>JavaScript</li>
-
-            </ul>
-
-        </div>
-
-        <div class="skill-box">
-
-            <h3>Libraries</h3>
-
-            <ul>
-
-                <li>Pandas</li>
-
-                <li>NumPy</li>
-
-                <li>Matplotlib</li>
-
-                <li>Seaborn</li>
-
-                <li>Scikit-Learn</li>
-
-            </ul>
-
-        </div>
-
-        <div class="skill-box">
-
-            <h3>Tools</h3>
-
-            <ul>
-
-                <li>Power BI</li>
-
-                <li>Excel</li>
-
-                <li>Git</li>
-
-                <li>GitHub</li>
-
-                <li>VS Code</li>
-
-                <li>MySQL</li>
-
-            </ul>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= PROJECTS ================= -->
-
-<section id="projects">
-
-    <h2 class="heading">
-
-        Featured Projects
-
-    </h2>
-
-    <div class="project-container">
-
-        <div class="project-card">
-
-            <img src="images\Screenshot 2026-07-31 131711.png">
-
-            <h3>Customer Segmentation</h3>
-
-            <p>
-
-                Machine Learning-Based Customer Profiling
-                and Market Segmentation System.
-
-            </p>
-
-            <a href="https://github.com/Adityakarande1805/Machine-Learning-Based-Customer-Profiling-and-Market-Segmentation-System">GitHub</a>
-
-        </div>
-
-        <div class="project-card">
-
-            <img src="images/project2.png">
-
-            <h3>E-Commerce Sales Analysis</h3>
-
-            <p>
-
-                Python Data Analysis Dashboard using
-                Pandas and Matplotlib.
-
-            </p>
-
-            <a href="#">GitHub</a>
-
-        </div>
-
-        <div class="project-card">
-
-            <img src="images/project3.png">
-
-            <h3>Fake News Detection</h3>
-
-            <p>
-
-                Machine Learning model for Fake News Prediction.
-
-            </p>
-
-            <a href="#">GitHub</a>
-            </div>
-            <div class="project-card">
-
-            <img src="images/project3.png">
-
-            <h3>Document Portal</h3>
-
-            <p>
-
-                Civil Registry Document Portal
-
-            </p>
-
-            <a href="https://github.com/Adityakarande1805/Civil_Registry_Document_Portal_">GitHub</a>
-            </div>
-            <div class="project-card">
-
-            <img src="images/project3.png">
-
-            <h3>Student Management System</h3>
-
-            <p>
-
-                Developed a Java application for managing student records.
-            </p>
-
-            <a href="#">GitHub</a>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= CERTIFICATES ================= -->
-
-<section id="certificates">
-
-    <h2 class="heading">
-
-        Certificates
-
-    </h2>
-
-    <div class="certificate-container">
-
-        <div class="certificate-card">
-
-            <i class="fa-solid fa-certificate"></i>
-
-            <h3>Deloitte Data Analytics Job Simulation</h3>
-
-        </div>
-
-        <div class="certificate-card">
-
-            <i class="fa-solid fa-certificate"></i>
-
-            <h3>Java Internship</h3>
-
-        </div>
-
-        <div class="certificate-card">
-
-            <i class="fa-solid fa-certificate"></i>
-
-            <h3>NPTL Python Programming</h3>
-
-        </div>
-        <div class="certificate-card">
-
-            <i class="fa-solid fa-certificate"></i>
-
-            <h3>Data Science</h3>
-
-        </div>
-        <div class="certificate-card">
-
-            <i class="fa-solid fa-certificate"></i>
-
-            <h3>Data Structure</h3>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= CONTACT ================= -->
-
-<section id="contact">
-
-    <h2 class="heading">
-
-        Contact Me
-
-    </h2>
-
-    <form>
-
-        <input
-        type="text"
-        placeholder="Your Name">
-
-        <input
-        type="email"
-        placeholder="Email">
-
-        <textarea
-        placeholder="Message"></textarea>
-
-        <button>
-
-            Send Message
-
-        </button>
-
-    </form>
-
-</section>
-
-<!-- ================= FOOTER ================= -->
-
-<footer>
-
-    <div class="social">
-
-        <a href="https://www.linkedin.com/in/aditya-karande-229142289/">
-            <i class="fab fa-linkedin"></i>
-        </a>
-
-        <a href="https://github.com/Adityakarande1805">
-            <i class="fab fa-github"></i>
-        </a>
-
-        <a href=" ">
-            adityakarande1805@gmail.com
-            <i class="fa-solid fa-envelope"></i>
-        </a>
-
-    </div>
-
-    <p>
-
-        © 2026 Aditya Karande.
-        All Rights Reserved.
-
-    </p>
-
-</footer>
-
-<script src="script.js"></script>
-
-</body>
-</html>
+<section id="research"><small>02 &nbsp; / &nbsp; Published book chapter</small>
+<h2>A Meta-Learning Framework for Automatic Machine Learning Model Selection Based on Healthcare Dataset Characteristics</h2>
+<p>In <em>Emerging Trends in AI and Intelligent Computing: Innovations &amp; Applications</em><br>Shine Book Publishing · ISBN 978-81-16108-45-2</p>
+<a href="https://doi.org/10.5281/zenodo.24375803">DOI 10.5281/zenodo.24375803 ↗</a></section>
+<section id="about"><small>03 &nbsp; / &nbsp; Background</small>
+<div class="grid"><div><h3>Education &amp; experience</h3>
+<p><b>MCA in Data Science · 2025–2027</b><br>Sinhgad Institute of Management and Computer Application, Pune · In progress</p>
+<p><b>BCA · 2022–2025 · 83%</b><br>Ganpatrao Arwade Commerce College, Sangli</p>
+<p><b>Deloitte Australia · Forage</b><br>In a virtual data analytics job simulation, I analyzed business data and built dashboards to support recommendations.</p>
+<p><b>Event coordinator</b> · Sinhgad Techdrill 2026</p></div>
+<div><h3>Technical skills</h3>
+<p><b>Data analysis</b><br>Python, SQL, pandas, NumPy, MySQL, SQL Server, data cleaning and exploratory analysis</p>
+<p><b>Machine learning</b><br>Scikit-learn, XGBoost, feature engineering, model evaluation, hypothesis testing and deep learning fundamentals</p>
+<p><b>Visualization &amp; development</b><br>Power BI, Tableau, Excel, Matplotlib, Seaborn, Streamlit, Jupyter, Colab and Git</p>
+<details><summary>Courses &amp; certificates</summary><ul><li>The Ultimate Job Ready Data Science Course</li><li>NPTEL Python Programming</li><li>Data Structures Using C</li><li>Java Programming</li><li>Master Entrepreneurship Programme in AI</li><li>Certificate of Publishing · Shine Book Publishing</li></ul></details></div></div>
+</section></main>
+<footer id="contact"><small>04 &nbsp; / &nbsp; Contact</small><h2>Get in touch</h2><div class="links"><a href="mailto:adityakarande1805@gmail.com">adityakarande1805@gmail.com</a><a href="https://www.linkedin.com/in/aditya-karande-229142289/">LinkedIn ↗</a><a href="https://github.com/Adityakarande1805">GitHub ↗</a></div></footer>
+</body></html>
