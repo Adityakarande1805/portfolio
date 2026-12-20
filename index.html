@@ -4,21 +4,31 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aditya Karande — Data Science & Machine Learning</title>
 <meta name="description" content="Aditya Karande’s data science portfolio. Explore published healthcare model selection research, customer segmentation and vehicle price prediction.">
-<link rel="stylesheet" href="style.css">
-<body><header><a class="brand" href="#home">AK<span>.</span></a><nav><a href="#work">Projects</a><a href="#research">Publication</a><a href="#about">About</a></nav><a class="contact" href="#contact">Contact ↗</a></header>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="style.css?v=3">
+<body><header><a class="brand" href="#home"><span>AK</span> Aditya Karande</a><nav><a href="#work">Projects</a><a href="#research">Publication</a><a href="#about">About</a></nav><a class="contact" href="#contact">Get in touch ↗</a></header>
 <main id="home">
 <section class="hero">
-<div><small>Pune, India &nbsp; / &nbsp; MCA · Data Science</small>
+<div><small>MCA in Data Science &nbsp; · &nbsp; Pune, India</small>
 <h1>Aditya <em>Karande</em></h1>
 <h2>Data Science &amp; Machine Learning</h2>
-<p>I build tools that help people choose machine learning models and understand their data. My published research explores how to shortlist classifiers for a new healthcare dataset.</p>
-<div class="links"><a class="btn" href="#work">Explore projects ↓</a><a href="assets/Aditya-Karande-CV.pdf" download>Download CV ↓</a></div></div>
-<div class="art"><div class="portrait"><img src="images/Aditya__image.jpeg" alt="Aditya Karande"></div></div>
+<p>I build predictive models and interactive dashboards. My published research helps narrow down which classifiers to try on a new healthcare dataset.</p>
+<div class="links"><a class="btn" href="#work">View projects ↓</a><a href="assets/Aditya-Karande-CV.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download CV</a></div></div>
+<div class="art">
+<svg aria-hidden="true" viewBox="0 0 400 400" fill="none">
+<circle cx="200" cy="200" r="186" stroke="#bfcaf7" stroke-dasharray="3 6"/>
+<circle cx="200" cy="200" r="171" stroke="#ced6fc"/>
+<circle cx="68.5" cy="68.5" r="7" fill="#455ae2"/>
+<circle cx="361" cy="293" r="6" fill="#455ae2"/>
+<circle cx="332" cy="69" r="4" fill="#8396fb"/>
+</svg><div class="portrait"><img src="images/Aditya__image.jpeg" alt="Aditya Karande"></div></div>
 </section>
-<section id="work"><small>01 &nbsp; / &nbsp; Selected projects</small>
+<section id="work"><h2 class="section-title">Selected projects</h2>
 <article class="feature">
-<div><small>Healthcare · Completed research</small>
-<h2>Which classifiers should you try first?</h2>
+<div><small>Featured research &nbsp; / &nbsp; Healthcare</small>
+<h2>Healthcare ML model selection</h2>
 <p>I built a Streamlit dashboard that recommends three classifiers for a new healthcare dataset. I extracted 17 dataset characteristics and compared seven algorithms using weighted F1 scores.</p>
 <p>A Random Forest learned to make recommendations from those comparisons. I tested it by holding out one dataset at a time.</p>
 <div class="links"><a href="https://github.com/Adityakarande1805/healthcare-meta-learning-framework">View GitHub project ↗</a><a href="#research">Publication ↓</a></div></div>
@@ -28,15 +38,15 @@
 <div class="note">This measures model selection, not patient-level prediction accuracy.</div></aside>
 </article>
 <div class="grid">
-<article><small>Clustering / Streamlit</small><h3>Customer segmentation</h3><p>I grouped customers by age, income and spending score with K-Means. I used PCA to visualize the groups and built an interactive dashboard to compare customer profiles.</p><a href="https://github.com/Adityakarande1805/Machine-Learning-Based-Customer-Profiling-and-Market-Segmentation-System">View code ↗</a></article>
-<article><small>Regression / Python</small><h3>Ford car price prediction</h3><p>I built regression models to estimate vehicle prices. I engineered features from vehicle attributes, encoded categorical variables and compared models using MAE, RMSE and R².</p><details><summary>How I evaluated the models</summary><p>MAE measures the average size of a pricing error. RMSE gives larger errors more weight. R² compares the model with a baseline that predicts the mean price.</p></details></article>
+<article><small>01 &nbsp; / &nbsp; Clustering · Streamlit</small><h3>Customer segmentation</h3><p>I grouped customers by age, income and spending score with K-Means. I used PCA to visualize the groups and built an interactive dashboard to compare customer profiles.</p><a href="https://github.com/Adityakarande1805/Machine-Learning-Based-Customer-Profiling-and-Market-Segmentation-System">View code ↗</a></article>
+<article><small>02 &nbsp; / &nbsp; Regression · Python</small><h3>Ford car price prediction</h3><p>I built regression models to estimate vehicle prices. I engineered features from vehicle attributes, encoded categorical variables and compared models using MAE, RMSE and R².</p><details><summary>How I evaluated the models</summary><p>MAE measures the average size of a pricing error. RMSE gives larger errors more weight. R² compares the model with a baseline that predicts the mean price.</p></details></article>
 </div>
 </section>
-<section id="research"><small>02 &nbsp; / &nbsp; Published book chapter</small>
+<section id="research"><small>Research publication &nbsp; / &nbsp; Book chapter</small>
 <h2>A Meta-Learning Framework for Automatic Machine Learning Model Selection Based on Healthcare Dataset Characteristics</h2>
 <p>In <em>Emerging Trends in AI and Intelligent Computing: Innovations &amp; Applications</em><br>Shine Book Publishing · ISBN 978-81-16108-45-2</p>
 <a href="https://doi.org/10.5281/zenodo.24375803">DOI 10.5281/zenodo.24375803 ↗</a></section>
-<section id="about"><small>03 &nbsp; / &nbsp; Background</small>
+<section id="about"><h2 class="section-title">Background</h2>
 <div class="grid"><div><h3>Education &amp; experience</h3>
 <p><b>MCA in Data Science · 2025–2027</b><br>Sinhgad Institute of Management and Computer Application, Pune · In progress</p>
 <p><b>BCA · 2022–2025 · 83%</b><br>Ganpatrao Arwade Commerce College, Sangli</p>
@@ -48,5 +58,5 @@
 <p><b>Visualization &amp; development</b><br>Power BI, Tableau, Excel, Matplotlib, Seaborn, Streamlit, Jupyter, Colab and Git</p>
 <details><summary>Courses &amp; certificates</summary><ul><li>The Ultimate Job Ready Data Science Course</li><li>NPTEL Python Programming</li><li>Data Structures Using C</li><li>Java Programming</li><li>Master Entrepreneurship Programme in AI</li><li>Certificate of Publishing · Shine Book Publishing</li></ul></details></div></div>
 </section></main>
-<footer id="contact"><small>04 &nbsp; / &nbsp; Contact</small><h2>Get in touch</h2><div class="links"><a href="mailto:adityakarande1805@gmail.com">adityakarande1805@gmail.com</a><a href="https://www.linkedin.com/in/aditya-karande-229142289/">LinkedIn ↗</a><a href="https://github.com/Adityakarande1805">GitHub ↗</a></div></footer>
+<footer id="contact"><small>Contact</small><h2>Let’s connect</h2><div class="links"><a href="mailto:adityakarande1805@gmail.com">adityakarande1805@gmail.com</a><a href="https://www.linkedin.com/in/aditya-karande-229142289/">LinkedIn ↗</a><a href="https://github.com/Adityakarande1805">GitHub ↗</a></div></footer>
 </body></html>
